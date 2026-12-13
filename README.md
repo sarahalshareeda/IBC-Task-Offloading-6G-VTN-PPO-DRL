@@ -37,5 +37,19 @@ Once your browser window opens, click on the related "code" file. For latency an
 
 P.S. You can play and choose whatever hyperparameters, network size, task size, and data rates you want to experiment with.
 
+# Related publication
+S. Al-Shareeda, F. Ozguner, K. Redmill, T. Q. Duong, and B. Canberk, "Lightweight authenticated task offloading in 6G-cloud vehicular twin networks," in *Proc. IEEE Wireless Communications and Networking Conference (WCNC)*, 2025.
+
 # Author
-Sarah Al-Shareeda (CAR-OSU USA, BTS-ITU Turkey, BCRG UK)
+Sarah Al-Shareeda. The work was carried out at CAR, The Ohio State University (USA), BTS and Istanbul Technical University (Türkiye), and BCRG (UK). The author is now with the Saiiara Research Lab, Universiti Malaya.
+
+# About the lab
+
+This repository is part of the [Saiiara Research Lab](https://claude.ai/artifact/Vm1MHphNNtptPfYcsDYwWd) at Universiti Malaya. Saiiara stands for Security and AI for Intelligent Autonomy and Resilient Architectures. The lab studies how AI and security meet in connected and autonomous systems on land, in the air, and at sea.
+
+The lab is led by Dr. Sarah Al-Shareeda, Senior Lecturer, Department of Computer Systems and Technology, Faculty of Computer Science and Information Technology, Universiti Malaya.
+
+- Lab website: https://claude.ai/artifact/Vm1MHphNNtptPfYcsDYwWd
+- ORCID: https://orcid.org/0000-0001-6337-0453
+- Google Scholar: https://scholar.google.com/citations?user=ygtTtgQAAAAJ
+- Contact: salshareeda@um.edu.my
